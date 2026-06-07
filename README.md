@@ -2,7 +2,7 @@
 
 6 months ago I wrote [remote_call](https://github.com/andrd3v/remote_call) — a way to call any function in a remote process by hijacking thread state on arm64.
 
-Yesterday I told [@nkhmelni](https://github.com/nkhmelni) about the idea — that instead of using opainject in my projects (like [Titanium](https://github.com/andrd3v)) I can just call `dlopen` directly through my own remote_call. No shellcode, no intermediate libraries, nothing extra. He said he wants to test it out.
+Yesterday I told [@nkhmelni](https://github.com/nkhmelni) about the idea — that instead of using opainject in my projects (like [Titanium](https://github.com/andrd3v/titanium)) I can just call `dlopen` directly through my own remote_call. No shellcode, no intermediate libraries, nothing extra. He said he wants to test it out.
 
 This morning I woke up, opened my mac, wrote a quick example, and it just works.
 
